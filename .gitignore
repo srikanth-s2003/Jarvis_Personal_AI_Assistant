@@ -1,0 +1,20 @@
+# System
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Node (in case handled at root)
+node_modules/
+.next/
+out/
+build/
