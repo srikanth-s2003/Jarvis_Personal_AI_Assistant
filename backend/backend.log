@@ -1,0 +1,15 @@
+INFO:     Will watch for changes in these directories: ['/Users/srikanths/Desktop/Diligent/backend']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [13157] using StatReload
+INFO:     Started server process [13205]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:53622 - "OPTIONS /api/chat HTTP/1.1" 200 OK
+Warning: PINECONE_API_KEY not set. RAG features will be disabled.
+INFO:     127.0.0.1:53622 - "POST /api/chat HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:53816 - "POST /api/chat HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:55049 - "OPTIONS /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55049 - "POST /api/chat HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:55191 - "OPTIONS /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55191 - "POST /api/chat HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:55220 - "POST /api/chat HTTP/1.1" 500 Internal Server Error

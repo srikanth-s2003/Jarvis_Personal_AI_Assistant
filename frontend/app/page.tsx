@@ -89,7 +89,7 @@ export default function Home() {
             <div className="absolute inset-0 animate-pulse rounded-full bg-cyan-400/20 blur-md"></div>
           </div>
           <h1 className="text-xl font-semibold tracking-wide text-slate-100">
-            JARVIS <span className="text-xs font-normal text-slate-500">v1.0</span>
+            JARVIS
           </h1>
         </div>
         <div className="flex items-center gap-2 text-xs text-slate-500">
@@ -117,8 +117,8 @@ export default function Home() {
               {/* Avatar */}
               <div className={twMerge(
                 "flex h-8 w-8 shrink-0 items-center justify-center rounded-full ring-1",
-                 m.role === "assistant" 
-                  ? "bg-cyan-950 ring-cyan-500/30 text-cyan-400" 
+                m.role === "assistant"
+                  ? "bg-cyan-950 ring-cyan-500/30 text-cyan-400"
                   : "bg-slate-800 ring-slate-600/30 text-slate-400"
               )}>
                 {m.role === "assistant" ? <Bot size={18} /> : <User size={18} />}
@@ -135,24 +135,24 @@ export default function Home() {
               >
                 {m.content}
                 {m.role === "assistant" && (
-                   <div className="absolute -bottom-5 left-0 text-[10px] text-slate-600 flex items-center gap-1 opacity-0 transition-opacity group-hover:opacity-100">
-                      <Sparkles size={10} /> AI Generated
-                   </div>
+                  <div className="absolute -bottom-5 left-0 text-[10px] text-slate-600 flex items-center gap-1 opacity-0 transition-opacity group-hover:opacity-100">
+                    <Sparkles size={10} /> AI Generated
+                  </div>
                 )}
               </div>
             </div>
           ))}
-          
+
           {isLoading && (
             <div className="flex gap-4">
-               <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cyan-950 ring-1 ring-cyan-500/30 text-cyan-400">
-                  <Bot size={18} />
-               </div>
-               <div className="flex items-center gap-1 mt-2">
-                  <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-cyan-500 [animation-delay:-0.3s]"></span>
-                  <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-cyan-500 [animation-delay:-0.15s]"></span>
-                  <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-cyan-500"></span>
-               </div>
+              <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cyan-950 ring-1 ring-cyan-500/30 text-cyan-400">
+                <Bot size={18} />
+              </div>
+              <div className="flex items-center gap-1 mt-2">
+                <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-cyan-500 [animation-delay:-0.3s]"></span>
+                <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-cyan-500 [animation-delay:-0.15s]"></span>
+                <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-cyan-500"></span>
+              </div>
             </div>
           )}
           <div ref={messagesEndRef} />
